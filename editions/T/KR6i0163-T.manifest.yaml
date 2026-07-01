@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0163/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0163/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩薩生地經
+  identifiers:
+    krp: KR6i0163
+    cbeta: T14n0533
+    cbeta_old_id: T14n0533
+    authorityid: CA0002452
+    json_key: T0533
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0533.xml
+    old_id: T14n0533
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0163_000-T.yaml, hash: 'sha256:83c0fb856fb378db3a4a88f27386a367f34a4cba626b1630eda0d4ce61fbc852'}
+  - {seq: 1, filename: KR6i0163_001-T.yaml, hash: 'sha256:236fc8a725cd085407d96e80105b833cd0b60c5531bcfbd87755863c347463ce'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0163_000-T.markers.yaml, hash: 'sha256:13ae4a555f497d4746a32fa5987d15137b3fd38dee1561940015b96a80350a51'}
+  - {seq: 1, role: markers, filename: assets/KR6i0163_001-T.markers.yaml, hash: 'sha256:2899469732832f74233c2476b89e65b31800db72436590b87709584e714a4c55'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0163_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1098
+  label: 菩薩生地經
+  type: juan
+  level: 1
+hash: sha256:1c56af69d3edbd2af6884f8b603ae03af4f5257348fb8a39239c5ca58d0a7ec1
