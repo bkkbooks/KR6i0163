@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0163_000.yaml, hash: 'sha256:83c0fb856fb378db3a4a88f27386a367f34a4cba626b1630eda0d4ce61fbc852'}
-  - {seq: 1, filename: KR6i0163_001.yaml, hash: 'sha256:42b611645845aca2729e0e19eb4559482e0569a9c74d0fdaf7db8e2a5a72d2c6'}
+  - {seq: 1, filename: KR6i0163_001.yaml, hash: 'sha256:236fc8a725cd085407d96e80105b833cd0b60c5531bcfbd87755863c347463ce'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0163_001.markers.yaml, hash: 'sha256:779f015d6b4fb98c2153f82617d37e166a83718fda54501c4cbb15573c1f62ce'}
+  - {seq: 0, role: markers, filename: assets/KR6i0163_000.markers.yaml, hash: 'sha256:64f4d61d0af4c9b6c7d8be029d15a35ea79d07fbe86dc2b811a45b11212f98ed'}
+  - {seq: 1, role: markers, filename: assets/KR6i0163_001.markers.yaml, hash: 'sha256:691c125185c6eb1bba3d92e55274128ddc0b6782fbfce4ba235615e1e231f166'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 菩薩生地經
   type: juan
   level: 1
-hash: sha256:c26d040710d3c1bcfe5e1cd0dc4b0ad2ae8e7f4704b3a7248523a71e16589827
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1c6fa5237535810147e5d3f263c6b50923e59ef2973c7258a0b284b83771a1ac
