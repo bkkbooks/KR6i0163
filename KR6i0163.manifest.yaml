@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0163/v1
 canonical_location: https://kanripo.org/bkk/KR6i0163/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 菩薩生地經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0163_000.yaml, hash: 'sha256:83c0fb856fb378db3a4a88f27386a367f34a4cba626b1630eda0d4ce61fbc852'}
-  - {seq: 1, filename: KR6i0163_001.yaml, hash: 'sha256:236fc8a725cd085407d96e80105b833cd0b60c5531bcfbd87755863c347463ce'}
+  - {seq: 1, filename: KR6i0163_001.yaml, hash: 'sha256:eeb8cc2386a8fbd240bcc6cf0701144818a853039b9da4f28f64bab342e0947a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0163_000.markers.yaml, hash: 'sha256:64f4d61d0af4c9b6c7d8be029d15a35ea79d07fbe86dc2b811a45b11212f98ed'}
-  - {seq: 1, role: markers, filename: assets/KR6i0163_001.markers.yaml, hash: 'sha256:691c125185c6eb1bba3d92e55274128ddc0b6782fbfce4ba235615e1e231f166'}
+  - {seq: 1, role: markers, filename: assets/KR6i0163_001.markers.yaml, hash: 'sha256:b1d7091cc02eeb724ff8885ca13dc55f7dae0df9fc8640ffa1bee8a43824dde5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 菩薩生地經
   type: juan
   level: 1
-hash: sha256:1c6fa5237535810147e5d3f263c6b50923e59ef2973c7258a0b284b83771a1ac
+hash: sha256:98dd5fae40052c842fb4536cbd244a2bb054f2428328b36ed92bf63d66c44758
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
